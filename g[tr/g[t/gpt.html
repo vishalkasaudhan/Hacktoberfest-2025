@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    h1 {
+      color: #0066cc;
+      margin-top: 20px;
+    }
+
+    h2 {
+      color: #cc3300;
+    }
+
+    ol, ul {
+      padding-left: 25px;
+      margin-bottom: 15px;
+    }
+
+    li {
+      margin: 5px 0;
+    }
+
+    button {
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background-color: #004080;
+    }
+
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <ol>
+    <li>CSE (Data Science) - Vishal Kasaudhan</li>
+  </ol>
+
+  <h2>HELLO BACCHON</h2>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi non voluptate nemo magnam in odit...</p>
+
+  <h1>Fruits</h1>
+  <ul>
+    <li>Mango
+      <ul>
+        <li>Small Mango</li>
+        <li>Big Mango</li>
+      </ul>
+    </li>
+    <li>Banana</li>
+    <li>Nora</li>
+  </ul>
+
+  <h1>Vegetables</h1>
+  <ul>
+    <li>Potato</li>
+    <li>Brinjal</li>
+    <li>Lady Finger</li>
+    <li>Pumpkin</li>
+    <li>Nora</li>
+    <li>Nora</li>
+    <li>Tomato</li>
+  </ul>
+
+  <button id="highlightBtn">Highlight Nora</button>
+
+  <script>
+    document.getElementById("highlightBtn").addEventListener("click", () => {
+      let items = document.querySelectorAll("li");
+      items.forEach(item => {
+        if (item.textContent.trim().toLowerCase() === "nora") {
+          item.classList.toggle("highlight");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
